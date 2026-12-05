@@ -28,8 +28,8 @@ Construo pontes entre a contabilidade consultiva e a engenharia de software — 
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| **[danfse-python](https://github.com/CalebeZacai/danfse-python)** | Gerador local de **DANFSe v2.0** (PDF A4 + QR Code oficial) a partir do XML autorizado da NFS-e Padrão Nacional (Sefin Nacional) — ideal como *fallback* quando o serviço público de PDF está indisponível. | `Python` `ReportLab` `XML` |
-| **[sqlite-dpapi-backup](https://github.com/CalebeZacai/sqlite-dpapi-backup)** | Utilitário CLI para backup quente (*WAL-safe*) de bancos SQLite com verificação de integridade, compressão `gzip`, criptografia autenticada **AES-256-GCM** e proteção de chave via **Windows DPAPI**. | `Python` `SQLite` `AES-256-GCM` `DPAPI` |
+| **[nfse-danfse-pdf](https://github.com/CalebeZacai/nfse-danfse-pdf)** | Gerador local de **DANFSe v2.0** (PDF A4 + QR Code oficial) a partir do XML autorizado da NFS-e Padrão Nacional (Sefin Nacional) — ideal como *fallback* quando o serviço público de PDF está indisponível. | `Python` `ReportLab` `XML` |
+| **[sqlite-encrypted-backup](https://github.com/CalebeZacai/sqlite-encrypted-backup)** | Utilitário CLI para backup quente (*WAL-safe*) de bancos SQLite com verificação de integridade, compressão `gzip`, criptografia autenticada **AES-256-GCM** e proteção de chave via **Windows DPAPI**. | `Python` `SQLite` `AES-256-GCM` `DPAPI` |
 
 > *Projetos operacionais internos da Zacais Consultoria (como o motor local **Zacais App** e o site institucional com CI/CD no Cloudflare Pages) são mantidos em repositórios privados por governança e sigilo fiscal.*
 
